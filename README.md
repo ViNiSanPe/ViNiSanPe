@@ -1,83 +1,52 @@
 <div align="center">
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=190&color=0:F7C843,100:2D6CDF&text=ViNiSanPe&fontColor=FFFFFF&fontAlignY=34&desc=Full%20Stack%20Developer%20%E2%80%A2%20Software%20Engineering%20%E2%80%A2%20AI&descAlignY=56"/>
-
-# Hey, I'm Vini 🐈‍⬛👋
-
-### Full Stack Developer • TypeScript • NestJS • Next.js • AWS • Docker
-
-I build reliable digital products that connect **business rules, APIs, interfaces, data and cloud infrastructure** — with a focus on automation, maintainability and operational efficiency.
-
-<br>
-
-<img src="https://language-count.joaopdias.dev.br/?username=ViNiSanPe&theme=yellow&card_width=700" />
-
-<br><br>
-
-<img src="https://skillicons.dev/icons?i=ts,nodejs,nestjs,nextjs,postgres,mongodb,aws,docker,githubactions,tailwind,figma,git" />
-
+  <img src="./assets/profile.gif" width="900" alt="Vini dos Santos Pereira — Software Developer and AI Engineering Student" />
+  <p>Building software around real business problems, with a focus on <strong>product value, reliability and technical feasibility.</strong></p>
+  <p>
+    <a href="https://www.linkedin.com/in/vini-dos-santos-pereira/"><img src="https://img.shields.io/badge/LinkedIn-0c1e27?style=for-the-badge&amp;logo=linkedin&amp;logoColor=e1993a" alt="LinkedIn" /></a>
+    <a href="https://vinispdev.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-e1993a?style=for-the-badge&amp;logoColor=0c1e27" alt="Portfolio" /></a>
+  </p>
 </div>
 
----
+### Experience
 
-# 🐱 About Me
+**Software Engineer · Representa Online** | Aug 2024 – Jan 2025  
+End-to-end development of production insurance and financial systems (NestJS, Next.js, MongoDB): automated financial workflows involving up to **R$1M/month**, audit trails, polymorphic data modeling, accessible interfaces, cloud infrastructure and CI/CD with **32%+ base-image cache reuse**.
 
-```ts
-const vini = {
-  role: "Full Stack Developer",
+**Freelance · Web Development & Digital Design**  
+Landing pages, CMS, UI/UX, visual identities, SEO, Google Search Console and Google Analytics, including outsourced projects with Celtra.
 
-  focus: [
-    "Software Engineering",
-    "Backend & API Development",
-    "Cloud & Infrastructure",
-    "Automation & Operational Efficiency",
-    "AI applied to software products"
-  ],
+### Engineering Projects
 
-  tech: {
-    languages: ["TypeScript", "JavaScript"],
-    backend: ["Node.js", "NestJS"],
-    frontend: ["Next.js", "Tailwind CSS"],
-    databases: ["PostgreSQL", "MongoDB"],
-    cloud: ["AWS EC2", "Amazon S3"],
-    devops: ["Docker", "GitHub Actions", "Docker Hub"]
-  },
+| Project | Engineering highlights |
+| :--- | :--- |
+| **VOX** · Real-time voting | Java/Spring Boot, Angular and PostgreSQL; 500+ voters, 1,000+ votes; transactional integrity, pessimistic locking and real-time synchronization. Load test: 10,000 requests, 100 concurrent users, 106 req/s, zero failures on AWS EC2 t2.micro. |
+| **Fleet Force** · FIAP × Sem Parar | Python-based fleet cost analytics, historical comparisons, atomic JSON persistence, data validation, 85 test methods, product prototyping and telemetry feasibility. |
+| **Gestão Camaleão** · Product & architecture | Visual identity, mascot and MVP architecture guidance: evolutionary architecture, YAGNI, fitness functions, C# and Tauri. |
 
-  education: {
-    fiap: "Artificial Intelligence — 2026 to 2028",
-    etec: "Systems Development — completed in 2025"
-  }
-}
-```
-
----
-
-# 🚀 What I Deliver
-
-- **Business automation:** developed a policy-management system that processed monthly financial files with values up to **R$1M**, replacing recurring manual search, verification and validation routines.
-- **Auditability:** implemented traceability of record changes, identifying **who changed what and when**, improving transparency and operational control.
-- **Full Stack delivery:** centralized policy and document management using **TypeScript, NestJS, Next.js and MongoDB**, connecting business rules, persistence and user interfaces.
-- **Cloud infrastructure:** integrated **Amazon S3** for centralized document storage and worked with applications running in **AWS EC2**.
-- **CI/CD optimization:** used **GitHub Actions, Docker Hub, multi-stage builds and layer caching**, achieving at least **32% cache reuse from the base image** and improving workflow efficiency.
-- **Frontend engineering:** built modular and reusable interfaces with **Next.js, Tailwind CSS and UI/UX practices** to simplify maintenance and product evolution.
-
----
-
-# 🌐 Let's Connect
+### Technical Toolkit
 
 <div align="center">
-
-<a href="https://www.linkedin.com/in/vini-dos-santos-pereira/">
-  <img src="https://img.shields.io/badge/LinkedIn-2D6CDF?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-<a href="https://github.com/ViNiSanPe">
-  <img src="https://img.shields.io/badge/GitHub-F7C843?style=for-the-badge&logo=github&logoColor=111111" />
-</a>
-
-<br><br>
-
-### 🐈 Building software, learning AI, and occasionally debugging with cat supervision.
-
+  <img src="https://skillicons.dev/icons?i=ts,js,python,java,angular,nextjs,nodejs,nestjs,spring,postgres,mongodb,aws,docker,githubactions,linux,git,tailwind,figma&amp;perline=9" alt="TypeScript, JavaScript, Python, Java, Angular, Next.js, Node.js, NestJS, Spring Boot, PostgreSQL, MongoDB, AWS, Docker, GitHub Actions, Linux, Git, Tailwind CSS and Figma" />
 </div>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:2D6CDF,100:F7C843"/>
+| Area | Skills |
+| :--- | :--- |
+| **Frontend** | HTML, CSS, SSR, SSG, CSR |
+| **Backend & data** | REST, WebSocket, STOMP, authentication, SQL, JSON, automated testing |
+| **Cloud & DevOps** | EC2, S3, Docker Hub, CI/CD |
+| **Product engineering** | Requirements, Scrum, Trello, MVP, prototyping, documentation, accessibility |
+| **AI & data — studying** | ML, DL, NLP, Computer Vision, LLMs, Generative AI, RAG, AI Agents, Data Analytics |
+| **AI ecosystem — academic** | TensorFlow, PyTorch, scikit-learn, Keras, Pandas, NumPy, OpenCV, YOLO, Azure, Google Cloud |
+
+### Education & Community
+
+- **FIAP** · Artificial Intelligence (2026–2028) · Full ProUni scholarship. AI Engineering & Integration, Cognitive Cybersecurity, Business Analytics, distributed computing, IoT, RPA and AI infrastructure.
+- **ETEC Guarulhos** · Systems Development (2023–2025).
+- **Volunteering** · AI Builder Tour (HostGator, Cubo Itaú): event support and immersion in agentic/harness engineering, LLM security and governance; Vozes da JUTA: community initiatives and communication.
+- **Languages** · Portuguese (native), English (C1), Brazilian Sign Language (basic).
+
+
+<div align="center">
+  <img src="https://language-count.joaopdias.dev.br/?username=ViNiSanPe&amp;theme=yellow&amp;card_width=700" width="700" alt="Most used programming languages across my GitHub repositories" />
+  <br />
+</div>
